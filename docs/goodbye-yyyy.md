@@ -9,3 +9,4 @@
 - [[goodbye-2023]]
 - [[goodbye-2024]]
 - [[goodbye-2025]]
+- [[private/goodbye-2026]]
