@@ -1770,10 +1770,10 @@
   },
   "publication": {
     "createdAt": "2026-02-22T08:40:31.759Z",
-    "updatedAt": "2026-10-10T09:04:56.017477051Z",
-    "contentHash": "5912599981aa16a39edbdbaf1e5c4b84061ed8ae",
-    "previousContentHash": "739403bec95fd3a2610b78ebfeb13bab506b3d4c",
-    "previousUpdatedAt": "2026-10-04T14:31:21.591683105Z"
+    "updatedAt": "2026-11-25T11:27:43.746031982Z",
+    "contentHash": "6514e9e603a215b7b8f70118894e62b3c64119ef",
+    "previousContentHash": "5912599981aa16a39edbdbaf1e5c4b84061ed8ae",
+    "previousUpdatedAt": "2026-10-10T09:04:56.017477051Z"
   },
   "software-engineer-in-ai-era": {
     "createdAt": "2026-02-28T00:52:10.421Z",
@@ -2018,5 +2018,12 @@
     "contentHash": "49af5d129a362e965a183e41a16896628e215804",
     "previousContentHash": "275b5729b61f2ee8732e1e6513a6b25bc5e4a1a7",
     "previousUpdatedAt": "2026-11-20T12:31:41.612169922Z"
+  },
+  "lifetime-financial-advice": {
+    "createdAt": "2026-11-25T11:27:47.806Z",
+    "updatedAt": "2026-11-25T12:35:13.52447998Z",
+    "contentHash": "7b286f194f64fa42a29e229456daf6191b0f7775",
+    "previousContentHash": "37a82a9206f796e372b7ab9bb81e50ce0524ae5c",
+    "previousUpdatedAt": "2026-11-25T12:34:00.610456055Z"
   }
 }
