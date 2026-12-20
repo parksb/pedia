@@ -4,6 +4,8 @@
 
 ### 문헌
 
+- [[une-breve-histoire-de-leglite]]
+- [[better-data-visualizations]]
 - [[lifetime-financial-advice]]
 - [[aesthetics-of-the-everyday]]
 - [[work-with-the-garage-door-up]]

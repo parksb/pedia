@@ -1032,10 +1032,10 @@
   },
   "justifying-injustice": {
     "createdAt": "2024-12-22T14:10:44Z",
-    "updatedAt": "2026-02-18T14:17:47.427582031Z",
-    "contentHash": "f111da7fcbdf116b36f200112bcb3d5c663d0424",
-    "previousContentHash": "9e970d3cc7366514304e38b14fd5a9f81e0dcec6",
-    "previousUpdatedAt": "2025-11-01T11:08:10.229Z"
+    "updatedAt": "2026-12-19T07:33:11.152418945Z",
+    "contentHash": "a91eacc57464a5b7887638832d6249e75a5c8b83",
+    "previousContentHash": "f111da7fcbdf116b36f200112bcb3d5c663d0424",
+    "previousUpdatedAt": "2026-02-18T14:17:47.427582031Z"
   },
   "typescript": {
     "createdAt": "2020-12-16T09:15:20Z",
@@ -1770,10 +1770,10 @@
   },
   "publication": {
     "createdAt": "2026-02-22T08:40:31.759Z",
-    "updatedAt": "2026-11-25T11:27:43.746031982Z",
-    "contentHash": "6514e9e603a215b7b8f70118894e62b3c64119ef",
-    "previousContentHash": "5912599981aa16a39edbdbaf1e5c4b84061ed8ae",
-    "previousUpdatedAt": "2026-10-10T09:04:56.017477051Z"
+    "updatedAt": "2026-12-19T06:38:53.695157959Z",
+    "contentHash": "22aa2d01c161737c91389cef2230d00bb87f037d",
+    "previousContentHash": "ee56ee786b8d6df9ba4ff858a2df8d60ff205635",
+    "previousUpdatedAt": "2026-12-19T06:35:25.380422119Z"
   },
   "software-engineer-in-ai-era": {
     "createdAt": "2026-02-28T00:52:10.421Z",
@@ -2025,5 +2025,19 @@
     "contentHash": "7b286f194f64fa42a29e229456daf6191b0f7775",
     "previousContentHash": "37a82a9206f796e372b7ab9bb81e50ce0524ae5c",
     "previousUpdatedAt": "2026-11-25T12:34:00.610456055Z"
+  },
+  "une-breve-histoire-de-leglite": {
+    "createdAt": "2026-12-19T06:35:09.054Z",
+    "updatedAt": "2026-12-19T13:10:13.944521973Z",
+    "contentHash": "c01471f5f3f64771375fd669a6830b5f8b255d74",
+    "previousContentHash": "069201e73847341ef5218c69c8ad24fa19101dc2",
+    "previousUpdatedAt": "2026-12-19T13:04:18.385592041Z"
+  },
+  "better-data-visualizations": {
+    "createdAt": "2026-12-19T06:38:52.594Z",
+    "updatedAt": "2026-12-19T07:32:35.893538086Z",
+    "contentHash": "39a6faa4b7566a738abbd6e7e2d536224e5eef6a",
+    "previousContentHash": "5684f54785d988e48c3de8c054f203009d4c0c6c",
+    "previousUpdatedAt": "2026-12-19T06:42:13.882906982Z"
   }
 }
