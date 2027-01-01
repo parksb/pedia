@@ -1341,10 +1341,10 @@
   },
   "goodbye-yyyy": {
     "createdAt": "2021-08-01T07:44:42Z",
-    "updatedAt": "2026-11-08T10:30:44.692113037Z",
-    "contentHash": "81d564b75c3ad5572e0b4565e3c4c3de0ddc5e61",
-    "previousContentHash": "149e1e47e3263c64e75178bd6621d86c76e62e44",
-    "previousUpdatedAt": "2025-11-02T12:53:30Z"
+    "updatedAt": "2027-01-01T12:00:57.828256104Z",
+    "contentHash": "982be3f1a2b7291f45581cd62384437aa3f88651",
+    "previousContentHash": "81d564b75c3ad5572e0b4565e3c4c3de0ddc5e61",
+    "previousUpdatedAt": "2026-11-08T10:30:44.692113037Z"
   },
   "history-of-my-mobile-phones": {
     "createdAt": "2020-12-19T07:35:10Z",
@@ -2039,5 +2039,12 @@
     "contentHash": "39a6faa4b7566a738abbd6e7e2d536224e5eef6a",
     "previousContentHash": "5684f54785d988e48c3de8c054f203009d4c0c6c",
     "previousUpdatedAt": "2026-12-19T06:42:13.882906982Z"
+  },
+  "goodbye-2026": {
+    "createdAt": "2027-01-01T12:00:21.85Z",
+    "updatedAt": "2027-01-01T14:21:06.483226074Z",
+    "contentHash": "971eb5bc46d9e56297e3126bb1d1d343ba9af0e7",
+    "previousContentHash": "14664f6cec70bc97a2e43594bd3c65af812ba0ba",
+    "previousUpdatedAt": "2027-01-01T14:20:22.256042969Z"
   }
 }
